@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this code or the published split, please cite the paper below."
+title: "Real-Time Deepfake Detection via Cross-Modal Attention Fusion of Visual, Audio and Temporal Features: A ViT-CNN-LSTM/GRU Architecture (code and data)"
+authors:
+  - family-names: "<Author 1 family name>"
+    given-names: "<Author 1 given name>"
+    orcid: "https://orcid.org/0000-0000-0000-0000"
+  - family-names: "<Author 2 family name>"
+    given-names: "<Author 2 given name>"
+  - family-names: "<Author 3 family name>"
+    given-names: "<Author 3 given name>"
+license: MIT
+repository-code: "https://github.com/<user>/av-deepfake-cross-modal-attention"
+preferred-citation:
+  type: article
+  title: "Real-Time Deepfake Detection via Cross-Modal Attention Fusion of Visual, Audio and Temporal Features: A ViT-CNN-LSTM/GRU Architecture"
+  authors:
+    - family-names: "<Author 1 family name>"
+      given-names: "<Author 1 given name>"
+    - family-names: "<Author 2 family name>"
+      given-names: "<Author 2 given name>"
+    - family-names: "<Author 3 family name>"
+      given-names: "<Author 3 given name>"
+  journal: "International Journal of Information Technology and Computer Science (IJITCS)"
+  year: 2026
+  notes: "Under review (manuscript PAPER023551). Update volume, issue, pages and DOI after publication."
